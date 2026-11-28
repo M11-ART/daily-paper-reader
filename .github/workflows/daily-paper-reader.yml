@@ -1,8 +1,9 @@
 name: daily-paper-reader
 
 on:
-  schedule:
-    - cron: "30 18 * * *" # 北京时间次日 02:30（UTC 18:30）
+  # 定时任务已按需停用（2026-11-28）。如需恢复每日自动抓取，把下面两行取消注释即可。
+  # schedule:
+  #   - cron: "30 18 * * *" # 北京时间次日 02:30（UTC 18:30）
   workflow_dispatch:
     inputs:
       run_enrich:
